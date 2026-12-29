@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "TaskbarVolumeExtension (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "TaskbarVolumeExtension (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

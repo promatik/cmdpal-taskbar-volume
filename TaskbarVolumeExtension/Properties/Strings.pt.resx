@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="StateOn" xml:space="preserve">
+    <value>Volume na barra de tarefas: ligado</value>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>Volume na barra de tarefas: desligado</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>Roda do rato para mudar o volume, botão do meio para tirar o som</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>Ligar o volume na barra de tarefas</value>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>Desligar o volume na barra de tarefas</value>
+  </data>
+  <data name="TurnedOn" xml:space="preserve">
+    <value>Volume na barra de tarefas ligado</value>
+  </data>
+  <data name="TurnedOff" xml:space="preserve">
+    <value>Volume na barra de tarefas desligado</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Não foi possível ligar o volume na barra de tarefas</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Definições</value>
+  </data>
+  <data name="IsOnLabel" xml:space="preserve">
+    <value>Mudar o volume com a roda do rato na barra de tarefas</value>
+  </data>
+  <data name="VolumeStepLabel" xml:space="preserve">
+    <value>Quanto muda o volume a cada passo da roda</value>
+  </data>
+  <data name="MuteLabel" xml:space="preserve">
+    <value>Tirar e repor o som com o botão do meio</value>
+  </data>
+  <data name="MuteDescription" xml:space="preserve">
+    <value>Numa zona vazia da barra de tarefas ou no ícone do volume. Em cima de uma aplicação, o botão do meio continua a abrir uma janela nova.</value>
+  </data>
+</root>

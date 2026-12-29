@@ -1,0 +1,7 @@
+bin/
+obj/
+AppPackages/
+BundleArtifacts/
+Installed/
+.vs/
+*.user

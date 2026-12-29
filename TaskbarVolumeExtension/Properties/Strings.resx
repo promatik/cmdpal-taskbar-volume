@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="StateOn" xml:space="preserve">
+    <value>Taskbar volume: on</value>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>Taskbar volume: off</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>Scroll to change the volume, middle-click to mute</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>Turn taskbar volume on</value>
+    <comment>Action of the entry, shown next to the Enter key.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>Turn taskbar volume off</value>
+    <comment>Action of the entry, shown next to the Enter key.</comment>
+  </data>
+  <data name="TurnedOn" xml:space="preserve">
+    <value>Taskbar volume turned on</value>
+  </data>
+  <data name="TurnedOff" xml:space="preserve">
+    <value>Taskbar volume turned off</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Taskbar volume could not be turned on</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="IsOnLabel" xml:space="preserve">
+    <value>Change the volume by scrolling on the taskbar</value>
+  </data>
+  <data name="VolumeStepLabel" xml:space="preserve">
+    <value>How much each notch of the wheel changes the volume</value>
+  </data>
+  <data name="MuteLabel" xml:space="preserve">
+    <value>Mute with the middle button</value>
+  </data>
+  <data name="MuteDescription" xml:space="preserve">
+    <value>On an empty area of the taskbar or on the volume icon. On an app, the middle button still opens a new window.</value>
+  </data>
+</root>
