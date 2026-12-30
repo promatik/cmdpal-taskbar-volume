@@ -16,11 +16,7 @@ internal sealed partial class TaskbarVolumeItem : CommandItem
     public TaskbarVolumeItem(TaskbarVolume taskbarVolume, ExtensionSettings settings)
         : this(taskbarVolume, new ToggleTaskbarVolumeCommand(taskbarVolume))
     {
-        // The page comes with a name in English, whatever the language is.
-        var settingsPage = (ContentPage)settings.Settings.SettingsPage;
-        settingsPage.Name = Strings.Settings;
-
-        MoreCommands = [new CommandContextItem(settingsPage)];
+        MoreCommands = [new CommandContextItem(settings.SettingsPage)];
     }
 
     private TaskbarVolumeItem(TaskbarVolume taskbarVolume, ToggleTaskbarVolumeCommand command)

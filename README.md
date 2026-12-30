@@ -42,7 +42,7 @@ To update, run `git pull` in the folder you cloned, then `pwsh tools/Install-Loc
 To uninstall, run this command and then delete the folder:
 
 ```powershell
-Get-AppxPackage TaskbarVolumeExtension | Remove-AppxPackage
+Get-AppxPackage promatik.TaskbarVolumeforCommandPalette | Remove-AppxPackage
 ```
 
 ## Use
@@ -84,9 +84,9 @@ Each movement of the mouse takes about 0.02 ms more while the extension is on, m
 - The smallest change is 2%, because that is how much Windows changes the volume with each command.
 - Windows can stop sending mouse events to the extension, for example when the computer wakes up. If that happens, the wheel works again within a minute.
 
-It was tested with a mouse, on one ARM64 computer with Windows 11 26H2 and PowerToys 0.103. These were not tested:
+It was tested with a mouse, on one ARM64 computer with Windows 11 26H2 and PowerToys 0.103, with both the ARM64 and the x64 versions. These were not tested:
 
-- An x64 computer. The x64 version builds and passes the tests of its rules, but nobody has used it yet.
+- An x64 computer. The x64 version ran on that ARM64 computer, because Windows runs x64 programs there too.
 - A touchpad.
 - More than one screen.
 - A taskbar that hides itself.

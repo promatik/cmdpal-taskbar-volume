@@ -10,7 +10,10 @@ $folder = Join-Path $root 'Installed'
 $platform = $env:PROCESSOR_ARCHITECTURE -eq 'ARM64' ? 'ARM64' : 'x64'
 $name = ([xml](Get-Content (Join-Path $root 'TaskbarVolumeExtension\Package.appxmanifest') -Raw)).Package.Identity.Name
 
-if (Test-Path $output) { Remove-Item $output -Recurse }
+# From scratch, because a build over an old one can leave a new assembly out of the list that .NET
+# reads (deps.json), and the extension then fails when it needs that assembly.
+foreach ($old in $output, (Join-Path (Split-Path $project) 'obj')) { if (Test-Path $old) { Remove-Item $old -Recurse } }
+
 dotnet build $project --nologo -c Release -p:Platform=$platform -p:GenerateAppxPackageOnBuild=true -p:AppxBundle=Never "-p:AppxPackageDir=$output/"
 if ($LASTEXITCODE) { throw 'The build failed.' }
 $package = Get-ChildItem $output -Recurse -Filter 'TaskbarVolumeExtension_*.msix'

@@ -8,16 +8,16 @@
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap uap3 rescap">
 
-  <!-- Development identity. Before submitting to the Microsoft Store, replace Name, Publisher and
-       PublisherDisplayName with the values in Partner Center > Product identity. -->
+  <!-- The identity in the Microsoft Store, from Partner Center > Product identity. The DisplayName
+       below is the name reserved there. Command Palette shows the shorter one of the extension. -->
   <Identity
-    Name="TaskbarVolumeExtension"
-    Publisher="CN=TaskbarVolumeDevelopment"
+    Name="promatik.TaskbarVolumeforCommandPalette"
+    Publisher="CN=EEB24B38-90B0-4122-8B36-5F40742BBD4D"
     Version="1.0.0.0" />
 
   <Properties>
-    <DisplayName>Taskbar Volume</DisplayName>
-    <PublisherDisplayName>Taskbar Volume Development</PublisherDisplayName>
+    <DisplayName>Taskbar Volume for Command Palette</DisplayName>
+    <PublisherDisplayName>promatik</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 

@@ -39,6 +39,9 @@
   <data name="Settings" xml:space="preserve">
     <value>Definições</value>
   </data>
+  <data name="Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
   <data name="IsOnLabel" xml:space="preserve">
     <value>Mudar o volume com a roda do rato na barra de tarefas</value>
   </data>

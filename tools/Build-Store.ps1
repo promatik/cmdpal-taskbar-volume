@@ -9,7 +9,9 @@ $output = Join-Path $root 'AppPackages'
 
 function Assert-Success([string]$step) { if ($LASTEXITCODE) { throw "$step failed." } }
 
-if (Test-Path $output) { Remove-Item $output -Recurse }
+# From scratch, because a build over an old one can leave a new assembly out of the list that .NET
+# reads (deps.json), and the extension then fails when it needs that assembly.
+foreach ($old in $output, (Join-Path (Split-Path $project) 'obj')) { if (Test-Path $old) { Remove-Item $old -Recurse } }
 
 # Restored once and first, because it writes files that both builds read.
 dotnet restore $project -p:Configuration=Release -p:Platform=x64

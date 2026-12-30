@@ -3,6 +3,7 @@
 // See the LICENSE file in the project root for more information.
 
 using Microsoft.CommandPalette.Extensions;
+using Microsoft.Win32;
 using Shmuelie.WinRTServer;
 using Shmuelie.WinRTServer.CsWinRT;
 using System;
@@ -28,7 +29,11 @@ public class Program
             TaskbarVolumeExtension extensionInstance = new(extensionDisposedEvent);
             server.RegisterClass<TaskbarVolumeExtension, IExtension>(() => extensionInstance);
             server.Start();
-            
+
+            // Windows asks the extension to close before it updates or removes the package. Without an
+            // answer, it waits 30 seconds and records that the extension stopped responding.
+            SystemEvents.SessionEnded += (_, _) => extensionDisposedEvent.Set();
+
             // This will make the main thread wait until the event is signalled by the extension class.
             // Since we have single instance of the extension object, we exit as soon as it is disposed.
             extensionDisposedEvent.WaitOne();

@@ -41,6 +41,9 @@
   <data name="Settings" xml:space="preserve">
     <value>Settings</value>
   </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
   <data name="IsOnLabel" xml:space="preserve">
     <value>Change the volume by scrolling on the taskbar</value>
   </data>

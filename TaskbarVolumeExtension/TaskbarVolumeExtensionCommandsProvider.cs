@@ -17,7 +17,7 @@ public sealed partial class TaskbarVolumeExtensionCommandsProvider : CommandProv
         Id = "TaskbarVolume";
         DisplayName = "Taskbar Volume";
         Icon = IconHelpers.FromRelativePath("Assets\\Icon.png");
-        Settings = settings.Settings;
+        Settings = settings;
 
         // The extension listens to the mouse, so Command Palette must keep it running instead of
         // caching its commands.

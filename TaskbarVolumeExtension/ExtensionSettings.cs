@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using Microsoft.CommandPalette.Extensions;
 using Microsoft.CommandPalette.Extensions.Toolkit;
 
 namespace TaskbarVolumeExtension;
@@ -8,7 +9,7 @@ namespace TaskbarVolumeExtension;
 /// <summary>
 /// The options in the settings page of the extension, which stay in a file.
 /// </summary>
-internal sealed class ExtensionSettings : JsonSettingsManager
+internal sealed partial class ExtensionSettings : JsonSettingsManager, ICommandSettings
 {
     private static readonly int[] VolumeSteps = [2, 4, 6, 8, 10];
 
@@ -39,6 +40,8 @@ internal sealed class ExtensionSettings : JsonSettingsManager
 
         Settings.SettingsChanged += (_, _) => SaveSettings();
     }
+
+    public IContentPage SettingsPage => new SettingsPage(Settings);
 
     public bool IsOn
     {

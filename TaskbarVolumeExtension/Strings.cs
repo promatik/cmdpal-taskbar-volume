@@ -26,6 +26,8 @@ internal static class Strings
 
     public static string Settings => Get(nameof(Settings));
 
+    public static string Save => Get(nameof(Save));
+
     public static string IsOnLabel => Get(nameof(IsOnLabel));
 
     public static string VolumeStepLabel => Get(nameof(VolumeStepLabel));
